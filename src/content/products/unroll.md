@@ -1,7 +1,7 @@
 ---
 name: Unroll
 tagline: Podcasts, minus the ad breaks
-description: An iPhone app that finds the ads in your podcasts and skips them before you hear them. Everything happens on your phone — no account, nothing uploaded.
+description: An iPhone app that finds the ads in your podcasts and skips them before you hear them. Ad detection happens on your phone, with no account.
 site: https://testflight.apple.com/join/1RdVtffd
 lang: Swift
 version: TestFlight
@@ -12,7 +12,7 @@ license: Proprietary
 noindex: true
 ---
 
-Unroll finds the sponsor reads in your podcasts and skips them before you press play. Everything happens on your iPhone, with no account and nothing uploaded.
+Unroll finds the sponsor reads in your podcasts and skips them before you press play. Ad detection happens on your iPhone, with no account and no tracking.
 
 ## How it works
 
