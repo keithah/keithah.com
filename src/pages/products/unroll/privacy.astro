@@ -10,9 +10,9 @@ import Base from '../../../layouts/Base.astro';
 
     <p>Unroll is a podcast player for iPhone, iPad and Apple Watch that finds the ad breaks in episodes and skips them. This policy explains what the app does with your data. The short version: there is no account, no advertising, no analytics and no tracking, and ad detection runs on your device.</p>
 
-    <h2>What stays on your device</h2>
+    <h2>What is kept on your device</h2>
     <ul>
-      <li>Your subscriptions, queue, playback positions and settings.</li>
+      <li>Your subscriptions, queue, playback positions and settings (also in your own iCloud, if sync is on; see below).</li>
       <li>Downloaded episodes, their transcripts and the ad breaks found in them. Transcription and ad detection run on your device; no episode audio or transcript is sent to us to find ads.</li>
       <li>Episode summaries made with Apple Intelligence, on devices that support it.</li>
     </ul>
@@ -34,7 +34,7 @@ import Base from '../../../layouts/Base.astro';
       <li>the show and episode, the time in the episode, what Unroll skipped, the length and a fingerprint (checksum) of the episode audio, and anything you type;</li>
       <li>the app version and build, the detector version, and a random install ID created by the app so reports from one install can be grouped. It is not linked to your name, Apple Account or any device identifier;</li>
       <li>with detailed reports on (the default; you can turn it off in Settings), the nearby transcript and the episode's public audio address;</li>
-      <li>if you leave it on, playback diagnostics: iOS version, device model, language setting and the app build;</li>
+      <li>playback diagnostics (on by default; you can switch them off before sending): iOS version, device model, language setting and the app build, plus the on-device diagnostics log if you attach it;</li>
       <li>audio, unless you switch it off before sending: a short clip of the episode around that point, or for an episode sent for ad review or an ad in another language, the whole episode, compressed. A whole-episode upload also carries the full transcript (with detailed reports on), your region, language setting, time zone and when the episode was downloaded, because ads are chosen by these.</li>
     </ul>
     <p>Report text is sent to a Google Form; audio is sent to a Google Apps Script receiver that saves it to Google Drive. These are a private Google Sheet and Drive folder that only the developer can open. Reports are used only to improve ad detection, are never sold or shared, and are kept only as long as they are useful for that, or until you ask us to delete them.</p>
