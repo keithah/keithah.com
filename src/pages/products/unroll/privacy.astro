@@ -22,29 +22,31 @@ import Base from '../../../layouts/Base.astro';
 
     <h2>Services the app talks to</h2>
     <ul>
-      <li><strong>Podcast feeds and audio hosts.</strong> To play a show, Unroll downloads its public RSS feed and episodes from the publisher's servers, as any podcast app does. Those servers see your IP address.</li>
-      <li><strong>Search and charts.</strong> When you search or browse, your search terms are sent to Podcast Index, Apple's iTunes Search API and Apple's podcast charts to find shows.</li>
-      <li><strong>Importing from Spotify.</strong> If you choose to import shows from Spotify, Unroll looks up the show names on Spotify's public pages to match them to public feeds. We never ask for or store your Spotify password.</li>
+      <li><strong>Podcast feeds and audio hosts.</strong> To play a show, Unroll downloads its RSS feed and episodes from the publisher's servers, as any podcast app does. Those servers see your IP address.</li>
+      <li><strong>Private feeds.</strong> If you add a password-protected feed, its username and password are kept in this device's Keychain and sent only to that feed's server.</li>
+      <li><strong>Search, charts and recommendations.</strong> Your search terms, and the IDs and feed addresses of shows in your library, are sent to Podcast Index and Apple's iTunes Search API to find shows, artwork and recommendations. Apple's podcast charts are fetched to show what's popular.</li>
+      <li><strong>Importing from Spotify.</strong> If you import from Spotify, Unroll sends the show links you provide to Spotify's public oEmbed service to get the show names. Screenshots and Spotify data exports you import are read on your device. Unroll never asks for your Spotify password.</li>
     </ul>
 
-    <h2>Ad reports you choose to send</h2>
-    <p>If you tap Report in the player because an ad was missed or something was cut, Unroll sends us a report only when you tap Send. A report contains:</p>
+    <h2>Reports you choose to send</h2>
+    <p>If you tap Report in the player (a missed ad, something cut, an ad in another language, or an episode sent for ad review), Unroll sends it only when you tap Send. The report screen lists exactly what will be sent. A report contains:</p>
     <ul>
-      <li>the show and episode (title, feed address, episode ID), the time in the episode and the ad breaks Unroll found;</li>
-      <li>a short excerpt of that episode's transcript and a short clip of the episode audio around that point (the clip is on by default; you can switch it off before sending);</li>
-      <li>any note you type, and playback diagnostics if you leave that option on;</li>
-      <li>the app's build and detector version, and a random install ID created by the app, so reports from the same install can be grouped. It is not linked to your name, Apple Account or device identifiers.</li>
+      <li>the show and episode, the time in the episode, what Unroll skipped, the length and a fingerprint (checksum) of the episode audio, and anything you type;</li>
+      <li>the app version and build, the detector version, and a random install ID created by the app so reports from one install can be grouped. It is not linked to your name, Apple Account or any device identifier;</li>
+      <li>with detailed reports on (the default; you can turn it off in Settings), the nearby transcript and the episode's public audio address;</li>
+      <li>if you leave it on, playback diagnostics: iOS version, device model, language setting and the app build;</li>
+      <li>audio, unless you switch it off before sending: a short clip of the episode around that point, or for an episode sent for ad review or an ad in another language, the whole episode, compressed. A whole-episode upload also carries the full transcript (with detailed reports on), your region, language setting, time zone and when the episode was downloaded, because ads are chosen by these.</li>
     </ul>
-    <p>Reports are stored in a private Google Form, Google Sheet and Google Drive folder that only the developer can access, and are used only to improve ad detection. We do not sell or share them.</p>
+    <p>Report text is sent to a Google Form; audio is sent to a Google Apps Script receiver that saves it to Google Drive. These are a private Google Sheet and Drive folder that only the developer can open. Reports are used only to improve ad detection, are never sold or shared, and are kept only as long as they are useful for that, or until you ask us to delete them.</p>
 
     <h2>Diagnostics</h2>
-    <p>Unroll keeps a diagnostics log on your device. It leaves your device only if you choose to share it, for example from Settings. Crash reports are shared with us by Apple only if you have turned on sharing with app developers in iOS Settings.</p>
+    <p>Unroll keeps a diagnostics log on your device. It leaves your device only if you choose to share it, for example from Settings, or attach it to a report. Apple shares crash reports with us only if you have turned on sharing with app developers in iOS Settings; if you use a TestFlight beta, Apple also passes on crash reports and any feedback you send through TestFlight.</p>
 
     <h2>Children</h2>
     <p>Unroll is not directed at children and does not knowingly collect data from them.</p>
 
     <h2>Your choices</h2>
-    <p>You can use Unroll without sending any reports. To have reports you sent deleted, email us with the approximate date and the episode, and we will remove them. Deleting the app removes everything stored on your device; iCloud data can be removed in iOS Settings → [your name] → iCloud → Manage Storage.</p>
+    <p>You can use Unroll without sending any reports. To have reports you sent deleted, email us with the approximate date and the episode (or the report reference shown in the app), and we will remove them. Deleting the app removes everything stored on your device; iCloud data can be removed in iOS Settings → [your name] → iCloud → Manage Storage.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version will be posted here with a new date.</p>
