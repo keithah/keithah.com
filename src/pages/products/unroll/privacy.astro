@@ -1,0 +1,55 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="Unroll privacy policy" description="What the Unroll podcast app collects, and what it does not." noindex={true}>
+  <div class="sh" style="margin-bottom:4px">$ cat unroll/privacy.md</div>
+  <h1 style="font-size:20px;font-weight:500;margin-bottom:20px">Unroll privacy policy</h1>
+
+  <div class="prose">
+    <p><em>Last updated: 11 December 2026</em></p>
+
+    <p>Unroll is a podcast player for iPhone, iPad and Apple Watch that finds the ad breaks in episodes and skips them. This policy explains what the app does with your data. The short version: there is no account, no advertising, no analytics and no tracking, and ad detection runs on your device.</p>
+
+    <h2>What stays on your device</h2>
+    <ul>
+      <li>Your subscriptions, queue, playback positions and settings.</li>
+      <li>Downloaded episodes, their transcripts and the ad breaks found in them. Transcription and ad detection run on your device; no episode audio or transcript is sent to us to find ads.</li>
+      <li>Episode summaries made with Apple Intelligence, on devices that support it.</li>
+    </ul>
+
+    <h2>iCloud sync</h2>
+    <p>If you are signed in to iCloud, Unroll keeps your library in sync between your devices through your own private iCloud database. Apple stores it under your Apple Account; we cannot read it.</p>
+
+    <h2>Services the app talks to</h2>
+    <ul>
+      <li><strong>Podcast feeds and audio hosts.</strong> To play a show, Unroll downloads its public RSS feed and episodes from the publisher's servers, as any podcast app does. Those servers see your IP address.</li>
+      <li><strong>Search and charts.</strong> When you search or browse, your search terms are sent to Podcast Index, Apple's iTunes Search API and Apple's podcast charts to find shows.</li>
+      <li><strong>Importing from Spotify.</strong> If you choose to import shows from Spotify, Unroll looks up the show names on Spotify's public pages to match them to public feeds. We never ask for or store your Spotify password.</li>
+    </ul>
+
+    <h2>Ad reports you choose to send</h2>
+    <p>If you tap Report in the player because an ad was missed or something was cut, Unroll sends us a report only when you tap Send. A report contains:</p>
+    <ul>
+      <li>the show and episode (title, feed address, episode ID), the time in the episode and the ad breaks Unroll found;</li>
+      <li>a short excerpt of that episode's transcript and a short clip of the episode audio around that point (the clip is on by default; you can switch it off before sending);</li>
+      <li>any note you type, and playback diagnostics if you leave that option on;</li>
+      <li>the app's build and detector version, and a random install ID created by the app, so reports from the same install can be grouped. It is not linked to your name, Apple Account or device identifiers.</li>
+    </ul>
+    <p>Reports are stored in a private Google Form, Google Sheet and Google Drive folder that only the developer can access, and are used only to improve ad detection. We do not sell or share them.</p>
+
+    <h2>Diagnostics</h2>
+    <p>Unroll keeps a diagnostics log on your device. It leaves your device only if you choose to share it, for example from Settings. Crash reports are shared with us by Apple only if you have turned on sharing with app developers in iOS Settings.</p>
+
+    <h2>Children</h2>
+    <p>Unroll is not directed at children and does not knowingly collect data from them.</p>
+
+    <h2>Your choices</h2>
+    <p>You can use Unroll without sending any reports. To have reports you sent deleted, email us with the approximate date and the episode, and we will remove them. Deleting the app removes everything stored on your device; iCloud data can be removed in iOS Settings → [your name] → iCloud → Manage Storage.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted here with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Keith Herrington — <a href="mailto:keithah@me.com">keithah@me.com</a></p>
+  </div>
+</Base>
